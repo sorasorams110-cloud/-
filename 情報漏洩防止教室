@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="情報漏洩の原因や対策を学び、クイズで理解を確認できるサイト。パスワード作成ツールも利用できます。"><title>ネットあんぜん教室</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap bar"><a class="brand" href="index.html"><span aria-hidden="true">✦</span> ネットあんぜん教室</a><nav aria-label="メインメニュー"><a href="index.html" aria-current="page">トップ</a><a href="learn.html">情報漏洩を学ぶ</a><a href="quiz.html">クイズ</a><a href="password.html">パスワードを作る</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow">日常と職場のための情報セキュリティ</p><h1>ネットあんぜん教室</h1><p>情報漏洩が起こる理由と、被害を防ぐための行動を学べるサイトです。初めて学ぶ方から、学校や職場で復習したい方まで使えます。</p><div class="actions"><a class="button" href="learn.html">学習をはじめる</a><a class="button secondary" href="quiz.html">クイズに挑戦する</a></div></div><div class="art" aria-hidden="true"><i></i><b></b><div class="shield"><div class="lock"></div></div><span class="spark one">✦</span><span class="spark two">✧</span><span class="spark three">✦</span></div></section>
+<section aria-labelledby="guide"><h2 id="guide">このサイトでできること</h2>
+<div class="cards home-cards">
+<article id="learn"><h3>情報漏洩を学ぶ</h3><p>なぜ情報が漏れるのか、どんな被害が起きるのかを、身近な例で学びます。</p><a href="learn.html">学習ページを読む</a></article>
+<article><h3>クイズで理解を確かめる</h3><p>身近な場面をもとにした5問に答え、解説で判断の理由を確認できます。</p><a href="quiz.html">クイズを始める</a></article>
+<article><h3>パスワードを作る</h3><p>数字・アルファベット・記号と長さを選び、作ったパスワードをコピーできます。</p><a href="password.html">パスワード作成ページを開く</a></article>
+</div></section>
+<section class="panel" id="service"><h2>登録先で漏洩の知らせを受けた方へ</h2><p>アプリやサイトの運営会社から情報が漏れたときに、自分が対象か確かめる方法と、漏れた情報に応じた対処を確認できます。</p><a href="learn.html#service">登録先で漏洩が起きた場合の対策を読む</a></section>
+</main><footer><div class="wrap">ネットあんぜん教室</div></footer><script type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js";mountAutoSiteWidget({"kind":"auto","toolbarOrigin":null,"viewerRemixEnabled":false,"invitationBanner":true,"mobileEnabled":false,"environment":"production","chatgptOrigin":"https://chatgpt.com","locale":"ja-JP","accountId":"personal","projectId":"appgprj_6b05ca905dd48191973335ba7c19bf80","projectTitle":"ネットあんぜん教室"});</script></body></html>
