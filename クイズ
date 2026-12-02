@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="情報漏洩の備えと対応を5問のクイズで確認できます。"><title>理解度クイズ | ネットあんぜん教室</title><link rel="stylesheet" href="style.css"><script src="quiz.js" defer></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="index.html"><span aria-hidden="true">✦</span> ネットあんぜん教室</a><nav aria-label="メインメニュー"><a href="index.html">トップ</a><a href="learn.html">情報漏洩を学ぶ</a><a href="quiz.html" aria-current="page">クイズ</a><a href="password.html">パスワードを作る</a></nav></div></header>
+<main class="wrap tool">
+<h1>情報漏洩の理解度クイズ</h1>
+<p class="intro">各問で最も適切な行動を1つ選んでください。5問すべてに答えると、正解数と解説を確認できます。</p>
+<noscript><p>クイズの採点にはJavaScriptを有効にしてください。</p></noscript>
+<form id="quiz">
+<fieldset class="quiz-question" data-answer="1">
+  <legend>第1問　ログインを急がせるSMSが届きました。まずどうしますか？</legend>
+  <div class="quiz-options">
+    <label><input type="radio" name="q1" value="0" required> SMSのリンクからログインする</label>
+    <label><input type="radio" name="q1" value="1"> 普段使っている公式アプリやサイトで確認する</label>
+    <label><input type="radio" name="q1" value="2"> 返信して確認コードを伝える</label>
+  </div>
+  <p class="quiz-feedback" hidden><strong></strong> 普段使う公式アプリやブックマークを開いて確認します。SMSのリンク先は本物に似せた画面かもしれません。</p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="2">
+  <legend>第2問　登録先からの情報漏洩に備えて、普段からできることは何ですか？</legend>
+  <div class="quiz-options">
+    <label><input type="radio" name="q2" value="0" required> すべてのサービスで同じパスワードを使う</label>
+    <label><input type="radio" name="q2" value="1"> 登録先に求められた任意項目もすべて入力する</label>
+    <label><input type="radio" name="q2" value="2"> サービスごとに違うパスワードを使い、使える場合は多要素認証を設定する</label>
+  </div>
+  <p class="quiz-feedback" hidden><strong></strong> サービスごとに別のパスワードを使うと、漏洩の影響が他のサービスに広がりにくくなります。多要素認証はアカウントの保護を強めます。</p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="0">
+  <legend>第3問　通販サイトで会員情報が漏れた可能性があると知りました。最初に確認することは何ですか？</legend>
+  <div class="quiz-options">
+    <label><input type="radio" name="q3" value="0" required> 公式のお知らせで対象期間と漏れた可能性のある情報を確認する</label>
+    <label><input type="radio" name="q3" value="1"> SNSの投稿だけで、自分が対象か判断する</label>
+    <label><input type="radio" name="q3" value="2"> 返金を案内するメールにカード情報を返信する</label>
+  </div>
+  <p class="quiz-feedback" hidden><strong></strong> 公式アプリや公式サイトで、自分が対象か、どの情報が漏れた可能性があるか、運営会社が何を案内しているかを確認します。</p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="1">
+  <legend>第4問　登録先でカード情報が漏れた可能性があります。どの対応が適切ですか？</legend>
+  <div class="quiz-options">
+    <label><input type="radio" name="q4" value="0" required> サイトの表示名だけを変える</label>
+    <label><input type="radio" name="q4" value="1"> 利用明細を確認し、カード会社の公式窓口に相談する</label>
+    <label><input type="radio" name="q4" value="2"> 再発行のため、届いたメールに暗証番号を返信する</label>
+  </div>
+  <p class="quiz-feedback" hidden><strong></strong> 利用明細で不審な請求を確認し、カード会社の公式窓口に連絡して、停止や再発行が必要か相談します。</p>
+</fieldset>
+<fieldset class="quiz-question" data-answer="2">
+  <legend>第5問　仕事の資料を間違った相手に送ってしまいました。どうしますか？</legend>
+  <div class="quiz-options">
+    <label><input type="radio" name="q5" value="0" required> 受信者から連絡が来るまで待つ</label>
+    <label><input type="radio" name="q5" value="1"> 送信済みメールを自分の端末から削除する</label>
+    <label><input type="radio" name="q5" value="2"> 社内ルールに従い、何を・いつ・誰に送ったかを報告する</label>
+  </div>
+  <p class="quiz-feedback" hidden><strong></strong> 社内の窓口が早く対応できるよう、誤送信に気づいたら速やかに報告します。共有リンクを送った場合は、公開範囲も確認します。</p>
+</fieldset>
+<div class="actions">
+  <button class="button" type="submit">採点する</button>
+  <button class="button secondary" type="reset">最初からやり直す</button>
+</div>
+<p id="quiz-result" class="panel" tabindex="-1" hidden></p>
+</form>
+<p class="quiz-review"><a href="learn.html">学習ページで復習する</a></p>
+</main><footer><div class="wrap">ネットあんぜん教室</div></footer><script type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js";mountAutoSiteWidget({"kind":"auto","toolbarOrigin":null,"viewerRemixEnabled":false,"invitationBanner":true,"mobileEnabled":false,"environment":"production","chatgptOrigin":"https://chatgpt.com","locale":"ja-JP","accountId":"personal","projectId":"appgprj_6b05ca905dd48191973335ba7c19bf80","projectTitle":"ネットあんぜん教室"});</script></body></html>
