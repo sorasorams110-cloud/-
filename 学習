@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="情報漏洩の原因と影響、サービス利用者が事前にできる備えと、漏洩を知った後の対応を学べるサイト。"><title>情報漏洩を学ぶ | ネットあんぜん教室</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap bar"><a class="brand" href="index.html"><span aria-hidden="true">✦</span> ネットあんぜん教室</a><nav aria-label="メインメニュー"><a href="index.html">トップ</a><a href="learn.html" aria-current="page">情報漏洩を学ぶ</a><a href="quiz.html">クイズ</a><a href="password.html">パスワードを作る</a></nav></div></header>
+<main class="wrap"><section class="hero"><div><p class="eyebrow">日常と職場で役立つ情報セキュリティ</p><h1>情報漏洩の原因と対策を学ぶ</h1><p>情報漏洩が起きる理由と、被害を防ぐための行動を学びます。登録先のアプリやサイトで漏洩が起きた場合に備え、利用者ができることも確認しましょう。</p><div class="actions"><a class="button" href="#learn">情報漏洩を学ぶ</a><a class="button secondary" href="#service">登録先で漏洩したら</a></div></div><div class="art" aria-hidden="true"><i></i><b></b><div class="shield"><div class="lock"></div></div><span class="spark one">✦</span><span class="spark two">✧</span><span class="spark three">✦</span></div></section>
+<section id="learn">
+  <h2>情報漏洩（じょうほうろうえい）とは</h2>
+  <p class="intro">本来は許可された人だけが見られる情報が、外部に流出したり、権限のない人に見られたりすることです。個人の操作ミスや詐欺のほか、サービス運営会社や委託先で起きる事故でも発生します。</p>
+  <div class="cards">
+    <article><span class="icon" aria-hidden="true">✉</span><h3>偽のメッセージ</h3><p>本物に似せたログイン画面にパスワードや確認コードを入力すると、第三者に渡ることがあります。これをフィッシングと呼びます。</p><p class="tip">確認が必要なときは、普段使う公式アプリやブックマークから開きましょう。</p></article>
+    <article><span class="icon" aria-hidden="true">▧</span><h3>誤送信や公開設定のミス</h3><p>宛先を間違えて書類を送ったり、共有リンクを誰でも開ける設定にしたりすると、意図しない相手に情報が届きます。</p><p class="tip">送信や公開の前に、宛先・添付ファイル・公開範囲を確認しましょう。</p></article>
+    <article><span class="icon" aria-hidden="true">⚿</span><h3>サービス運営側の事故</h3><p>不正アクセスや設定ミス、委託先での事故によって、アプリやサイトに登録した情報が漏れることがあります。</p><p class="tip">必要な情報だけを登録し、万一のときに備えましょう。</p></article>
+  </div>
+</section>
+<section class="panel">
+  <h2>漏れた情報はどう悪用される？</h2>
+  <p>ログイン情報が漏れると、アカウントを乗っ取られたり、同じパスワードを使う別のサービスにも被害が広がったりします。氏名や連絡先は、本人を狙った詐欺に使われることがあります。カード情報が漏れた場合は、不正利用にも注意が必要です。</p>
+</section>
+<section class="panel">
+  <h2>誤送信や不審な入力に気づいたら</h2>
+  <p>公開範囲の設定を見直し、不要な共有リンクを無効にします。偽の画面にパスワードを入力した場合は、公式アプリやサイトで速やかに変更します。業務上の誤送信や情報漏洩の疑いは、社内のルールに従い、何を・いつ・誰に送ったかを速やかに報告しましょう。</p>
+</section>
+<section class="response" id="service">
+  <p class="eyebrow">アプリ・サイトの利用者向け</p>
+  <h2>登録先の会社から情報が漏れたら</h2>
+  <p class="intro">たとえば、利用している通販サイトが「会員情報が漏洩した可能性がある」と発表した場合です。対象期間や漏れた情報の種類によって、利用者が取るべき行動が変わります。</p>
+  <article class="panel">
+    <h3>漏洩前にできる備え</h3>
+    <ul>
+      <li><strong>サービスごとに違うパスワードを使う。</strong> 管理が難しければ、パスワード管理ツールを使いましょう。</li>
+      <li><strong>パスキーや多要素認証を設定する。</strong> 対応するサービスでは、端末のロック解除で使えるパスキーや、ログイン時に追加の確認を行う多要素認証を利用しましょう。</li>
+      <li><strong>登録情報を必要最小限にする。</strong> 任意項目やカード情報の保存は必要に応じて選びます。使わなくなったアカウントは、退会や登録情報の削除ができるか確認しましょう。</li>
+      <li><strong>通知を受け取れるようにする。</strong> 登録メールアドレスを最新に保ち、使える場合はログインやカード利用の通知を有効にしましょう。</li>
+    </ul>
+  </article>
+  <h3>漏洩を知った後の対応</h3>
+  <ol>
+    <li><strong>公式情報で、自分が対象か確かめる。</strong><p>メールやSMSのリンクからではなく、普段使う公式アプリや公式サイトからお知らせを開きます。対象期間、漏れた可能性のある情報、会社が案内する対応、相談窓口を確認してください。</p></li>
+    <li><strong>漏れた情報に合わせて対処する。</strong>
+      <ul>
+        <li><strong>パスワード・ログイン情報</strong> — 公式の案内に沿って変更し、同じパスワードを使った他のサービスも、それぞれ別のものに変えます。可能なら他の端末をログアウトさせ、利用履歴や登録情報を確認します。ログインできない場合は公式窓口に相談してください。</li>
+        <li><strong>カード情報</strong> — 利用明細を確認します。カード情報が漏れた可能性がある場合や身に覚えのない請求がある場合は、カード会社の公式窓口に連絡し、停止や再発行が必要か確認しましょう。</li>
+        <li><strong>氏名・住所・電話番号・メールアドレス</strong> — 漏洩のお知らせや返金を装う連絡に注意します。相手にパスワードや確認コードを伝えず、公式窓口から事実を確認してください。</li>
+      </ul>
+    </li>
+    <li><strong>通知を保管し、その後の変化を確認する。</strong><p>会社からの通知や不審な取引の日時を記録し、続報や利用履歴を確認します。仕事用のアカウントや業務情報が関係する場合は、社内の情報セキュリティ窓口にも速やかに報告してください。判断に迷う場合は、家族や信頼できる人に相談しましょう。</p></li>
+  </ol>
+  <a class="button" href="quiz.html">クイズで確認する</a>
+</section></main><footer><div class="wrap">ネットあんぜん教室</div></footer><script type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js";mountAutoSiteWidget({"kind":"auto","toolbarOrigin":null,"viewerRemixEnabled":false,"invitationBanner":true,"mobileEnabled":false,"environment":"production","chatgptOrigin":"https://chatgpt.com","locale":"ja-JP","accountId":"personal","projectId":"appgprj_6b05ca905dd48191973335ba7c19bf80","projectTitle":"ネットあんぜん教室"});</script></body></html>
